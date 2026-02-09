@@ -1,5 +1,13 @@
 Good day Sir Klevie!
 
+
+Setup requirements: 
+php, composer and laravel
+
+database: mysql, xampp control panel
+database name: marshburnweb
+
+
 seeded account:
 email: test@example.com
 pw: password123
