@@ -5,6 +5,7 @@ namespace Database\Seeders;
 use App\Models\User;
 use Illuminate\Database\Console\Seeds\WithoutModelEvents;
 use Illuminate\Database\Seeder;
+use Illuminate\Support\Facades\Hash;
 
 class DatabaseSeeder extends Seeder
 {
@@ -18,8 +19,14 @@ class DatabaseSeeder extends Seeder
         // User::factory(10)->create();
 
         User::factory()->create([
+            'username' => 'testuser',
             'name' => 'Test User',
             'email' => 'test@example.com',
+            'password'=> Hash::make('password123'),
+            'is_active' => true,
         ]);
+
+        // Buhat ug 99 ka random user ani nga function
+        User::factory(99)->create();
     }
 }
